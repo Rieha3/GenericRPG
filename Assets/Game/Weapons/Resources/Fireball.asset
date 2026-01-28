@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41b3bcf37552d78fe86d6613c6fdf589, type: 3}
+  m_Name: Fireball
+  m_EditorClassIdentifier: 
+  animatorOverride: {fileID: 22100000, guid: bc7abb5b9f874ca9f982e26c6b889914, type: 2}
+  weaponPrefab: {fileID: 6108869865065305159, guid: 22cedc494db3933c0957b1b6aeb119e8, type: 3}
+  attackRange: 15
+  weaponDamage: 15
+  percentageBonus: 10
+  isRightHanded: 0
+  projectile: {fileID: 5152476729451350390, guid: 2c0c515b33f3e8ef589a94182a64c7a6, type: 3}

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41b3bcf37552d78fe86d6613c6fdf589, type: 3}
+  m_Name: Bow
+  m_EditorClassIdentifier: 
+  animatorOverride: {fileID: 22100000, guid: fcb703305744b9d6e9d785195bcba2d3, type: 2}
+  weaponPrefab: {fileID: 9165939081571919387, guid: 630f8a76d393a64659dacf2dd503a00b, type: 3}
+  attackRange: 18
+  weaponDamage: 9
+  percentageBonus: 1000
+  isRightHanded: 0
+  projectile: {fileID: 5152476729451350390, guid: a057c9bc11a69f19f966f5fb6b413373, type: 3}
